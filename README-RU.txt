@@ -1,23 +1,14 @@
-ХРУЩЁВКИ-85 — сборка Windows EXE
+ХРУЩЁВКИ-85 — СБОРКА WINDOWS EXE
 
-Как получить EXE через GitHub:
-1. Распакуй содержимое архива в корень своего GitHub-репозитория.
-   В корне должны лежать index.html, main.js, package.json и папка .github.
-2. Загрузи изменения в ветку main (или master).
-3. Открой репозиторий на GitHub → вкладка Actions.
-4. Выбери workflow «Build Windows EXE» и нажми Run workflow.
-   Также сборка запускается автоматически после push в main/master.
-5. Открой завершившийся запуск workflow, прокрути вниз до Artifacts.
-6. Скачай Khrushchevki85-Windows-EXE.zip и распакуй его.
+В архиве находится обновлённый проект на основе файла игры, загруженного 19.12.2026.
 
-Внутри будут два EXE:
-- Khrushchyovki-85 1.0.0.exe — portable-версия, запускается без установки.
-- Хрущёвки-85 Setup 1.0.0.exe — установщик.
+КАК СОБРАТЬ EXE ЧЕРЕЗ GITHUB:
+1. Распакуйте архив.
+2. Загрузите содержимое папки Khrushchevki85-Windows в корень GitHub-репозитория (рядом должны лежать package.json, main.js, index.html и папка .github).
+3. Откройте вкладку Actions.
+4. Выберите Build Windows EXE и нажмите Run workflow.
+5. Дождитесь зелёного статуса.
+6. Внизу страницы запуска найдите Artifacts и скачайте Khrushchevki85-Windows-EXE.
+7. Распакуйте скачанный ZIP. Внутри будут EXE-файлы.
 
-Для локального запуска разработки нужны Node.js 22 или новее:
-  npm install
-  npm start
-
-Для локальной сборки на Windows:
-  npm install
-  npm run dist:win
+ВАЖНО: Сам EXE в этом архиве ещё не собран. Для создания Windows EXE используется GitHub Actions на Windows runner. Команда сборки отключает публикацию в GitHub, а установщик позволяет выбрать папку установки.
