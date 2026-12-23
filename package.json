@@ -1,50 +1,15 @@
 {
-  "name": "khrushchevki-85",
+  "name": "khrushchevki85",
   "version": "1.0.0",
-  "description": "Хрущёвки-85 — игра",
+  "description": "Хрущёвки-85",
   "main": "main.js",
-  "author": "",
-  "license": "UNLICENSED",
-  "scripts": {
-    "start": "electron .",
-    "dist:win": "electron-builder --win portable nsis --publish never"
-  },
-  "devDependencies": {
-    "electron": "^39.2.7",
-    "electron-builder": "^26.0.12"
-  },
+  "scripts": {"start": "electron .", "dist": "electron-builder --win portable"},
+  "devDependencies": {"electron": "^31.0.0", "electron-builder": "^24.13.3"},
   "build": {
-    "appId": "ru.khrushchevki85.game",
-    "productName": "Хрущёвки-85",
-    "asar": true,
-    "directories": {
-      "output": "dist"
-    },
-    "files": [
-      "index.html",
-      "main.js",
-      "package.json"
-    ],
-    "win": {
-      "target": [
-        {
-          "target": "portable",
-          "arch": [
-            "x64"
-          ]
-        },
-        {
-          "target": "nsis",
-          "arch": [
-            "x64"
-          ]
-        }
-      ]
-    },
-    "nsis": {
-      "oneClick": false,
-      "perMachine": false,
-      "allowToChangeInstallationDirectory": true
-    }
+    "appId": "ru.khrushchevki.game",
+    "productName": "Khrushchevki85",
+    "files": ["main.js", "preload.js", "netserver.js", "index.html", "style.css", "script.js"],
+    "win": {"target": "portable"},
+    "portable": {"artifactName": "Khrushchevki85.exe"}
   }
 }
